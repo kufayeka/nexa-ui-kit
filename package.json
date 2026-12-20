@@ -1,0 +1,35 @@
+{
+  "name": "@kufayeka/nexa-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Nexa kit: Lit web components (knx-*), zag.js machines for the behaviour, CodeMirror 6 for code, one set of design tokens (IBM Carbon softened, light and dark). It does not need Node-RED, and it sits next to the Nexa dashboard's nx-* kit without touching it.",
+  "main": "dist/kit.bundle.js",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node test/kit.test.js"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.3",
+    "@codemirror/commands": "^6.11.0",
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-json": "^6.0.1",
+    "@codemirror/lang-sql": "^6.10.0",
+    "@codemirror/language": "^6.12.4",
+    "@codemirror/state": "^6.7.4",
+    "@codemirror/view": "^6.43.11",
+    "@lezer/highlight": "^1.2.3",
+    "@zag-js/dialog": "^1.46.0",
+    "@zag-js/menu": "^1.46.0",
+    "@zag-js/splitter": "^1.46.0",
+    "@zag-js/tabs": "^1.46.0",
+    "@zag-js/toast": "^1.46.0",
+    "@zag-js/tooltip": "^1.46.0",
+    "@zag-js/vanilla": "^1.46.0",
+    "font-awesome": "^4.7.0",
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
