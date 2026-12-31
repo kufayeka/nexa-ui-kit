@@ -4,7 +4,7 @@ import { defaultKeymap, history, historyKeymap, indentWithTab } from "@codemirro
 import { syntaxHighlighting, defaultHighlightStyle, HighlightStyle, bracketMatching, indentOnInput } from "@codemirror/language";
 import { tags as t } from "@lezer/highlight";
 import { autocompletion, completionKeymap, closeBrackets, closeBracketsKeymap } from "@codemirror/autocomplete";
-import { javascript } from "@codemirror/lang-javascript";
+import { javascript, javascriptLanguage, scopeCompletionSource } from "@codemirror/lang-javascript";
 import { css } from "@codemirror/lang-css";
 import { json } from "@codemirror/lang-json";
 import { sql, PostgreSQL } from "@codemirror/lang-sql";
@@ -279,14 +279,39 @@ function litHtmlHighlightPlugin() {
     }, { decorations: function (v) { return v.decorations; } });
 }
 
+// Standard JavaScript + Web API built-ins for CM6's scopeCompletionSource (so Date, Math., JSON., Object., Array.,
+// Intl., Promise., console., parseInt, etc. all autocomplete without leaking internal Studio globals).
+const JS_BUILTIN_NAMES = [
+    "Date", "Math", "JSON", "Object", "Array", "String", "Number", "Boolean", "BigInt", "Symbol",
+    "Promise", "Map", "Set", "WeakMap", "WeakSet", "RegExp", "Error", "TypeError", "RangeError", "SyntaxError",
+    "Intl", "URL", "URLSearchParams", "ArrayBuffer", "DataView", "Uint8Array", "Int32Array", "Float64Array",
+    "TextEncoder", "TextDecoder", "Reflect", "Proxy", "console", "crypto", "performance",
+    "parseInt", "parseFloat", "isNaN", "isFinite", "encodeURI", "decodeURI", "encodeURIComponent", "decodeURIComponent",
+    "atob", "btoa", "structuredClone", "fetch", "AbortController", "FormData", "Blob", "File",
+    "Headers", "Request", "Response", "Event", "CustomEvent", "document", "window", "navigator", "location", "history",
+    "localStorage", "sessionStorage", "requestAnimationFrame", "cancelAnimationFrame", "queueMicrotask"
+];
+
+let _jsGlobalCompletion = null;
+function jsGlobalCompletion() {
+    if (_jsGlobalCompletion) return _jsGlobalCompletion;
+    const scope = {};
+    const g = typeof globalThis !== "undefined" ? globalThis : (typeof window !== "undefined" ? window : {});
+    JS_BUILTIN_NAMES.forEach(function (name) {
+        if (g[name] !== undefined) scope[name] = g[name];
+    });
+    _jsGlobalCompletion = javascriptLanguage.data.of({ autocomplete: scopeCompletionSource(scope) });
+    return _jsGlobalCompletion;
+}
+
 function languageExtension(language) {
     // a binding expression has no grammar here: plain text, its own sources and checks only (no JavaScript keywords)
     if (language === "expression") return [];
-    if (language === "lit") return [javascript(), litHtmlHighlightPlugin()];
+    if (language === "lit") return [javascript(), jsGlobalCompletion(), litHtmlHighlightPlugin()];
     if (language === "css") return css();
     if (language === "json") return json();
     if (language === "sql") return sql({ dialect: PostgreSQL, upperCaseKeywords: false });
-    return javascript();
+    return [javascript(), jsGlobalCompletion()];
 }
 
 /**

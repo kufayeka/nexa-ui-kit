@@ -85,7 +85,16 @@ export class KnxCodeField extends KnxElement {
 
     openBig() { this.draft = this.text; this.big = true; }
     cancel() { this.big = false; }
-    apply() { this.big = false; this.say('knx-code-change', { value: this.draft }); }
+    async apply() {
+        const val = this.draft;
+        this.big = false;
+        // Let <knx-dialog> (zag.js modal) finish closing and release its page pointer-events/scroll lock
+        // BEFORE notifying the parent form (which may close and unmount this field immediately).
+        await this.updateComplete;
+        const dlg = this.querySelector('knx-dialog');
+        if (dlg && dlg.updateComplete) await dlg.updateComplete;
+        this.say('knx-code-change', { value: val, fromBig: true });
+    }
 
     /** The first problem the diagnose of the field finds in its text, under the box: on which line, and what. A warning is said as one, in its own colour. */
     problemLine() {
