@@ -1,5 +1,7 @@
 // A dialog (zag.js `dialog` machine: focus is kept inside, Escape and a click outside close it, the page behind cannot be used). It is controlled: the owner says `open`, and hears `knx-close`.
 //   html`<knx-dialog .open=${this.open} heading="New project" .body=${html`...`} .actions=${html`<button>...</button>`} @knx-close=${...}></knx-dialog>`
+//   icon, subtitle, .status: optional, for the header: a Font Awesome class in a small tile (its colour is --knx-dialog-tone), a line under the title, and what
+//   stands at the right (a state).
 //   size: "sm" | "md" (the default) | "xl". The box gets the class `knx-dialog-<size>`, so a host can add sizes of its own with one CSS rule.
 //
 // Host options (this came from the API maker Studio, which styles its buttons with its own classes):
@@ -28,6 +30,10 @@ knx-dialog .knx-positioner { position: fixed; inset: 0; display: flex; align-ite
 .knx-ask-text { color: var(--knx-text); line-height: 1.5; }
 .knx-dialog header { padding: 14px 20px; border-bottom: 1px solid var(--knx-border-subtle); display: flex; align-items: center; }
 .knx-dialog header h3 { margin: 0; flex: 1; font-size: 16px; color: var(--knx-text-strong); }
+.knx-dialog header .knx-dialog-tile { flex: 0 0 auto; width: 32px; height: 32px; margin-right: 12px; border-radius: 3px; display: grid; place-items: center; font-size: 15px; color: var(--knx-dialog-tone, var(--knx-accent)); background: color-mix(in srgb, var(--knx-dialog-tone, var(--knx-accent)) 14%, transparent); }
+.knx-dialog header .knx-dialog-head { flex: 1; min-width: 0; padding: 0; border: 0; font-weight: 400; }
+.knx-dialog header .knx-dialog-head h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.knx-dialog header .knx-dialog-head span { font-size: 12px; color: var(--knx-text-muted); }
 .knx-dialog-body { padding: 16px 20px; overflow: auto; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
 .knx-dialog-body p { margin: 0; }
 .knx-dialog footer { padding: 12px 20px; border-top: 1px solid var(--knx-border-subtle); display: flex; justify-content: flex-end; gap: 8px; }
@@ -49,6 +55,9 @@ export class KnxDialog extends KnxElement {
     static properties = {
         open: { type: Boolean },
         heading: { type: String },
+        icon: { type: String },
+        subtitle: { type: String },
+        status: { attribute: false },
         size: { type: String },
         body: { attribute: false },
         actions: { attribute: false }
@@ -79,7 +88,9 @@ export class KnxDialog extends KnxElement {
             <div ${spread(api.getPositionerProps())} class="knx-positioner">
                 <div ${spread(api.getContentProps())} class="knx-dialog knx-dialog-${this.size}">
                     <header>
-                        <h3 ${spread(api.getTitleProps())}>${this.heading}</h3>
+                        ${this.icon ? html`<span class="knx-dialog-tile"><i class=${'fa ' + this.icon}></i></span>` : nothing}
+                        ${this.subtitle ? html`<div class="knx-dialog-head"><h3 ${spread(api.getTitleProps())}>${this.heading}</h3><span>${this.subtitle}</span></div>` : html`<h3 ${spread(api.getTitleProps())}>${this.heading}</h3>`}
+                        ${this.status || nothing}
                         <button type="button" class=${options.closeButtonClass} title="Close" ${spread(api.getCloseTriggerProps())}><i class="fa fa-times"></i></button>
                     </header>
                     <div class="knx-dialog-body">${this.body}</div>

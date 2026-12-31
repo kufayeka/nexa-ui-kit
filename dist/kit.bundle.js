@@ -702,7 +702,7 @@
     }
   });
 
-  // node_modules/@lit/reactive-element/css-tag.js
+  // ../node_modules/@lit/reactive-element/css-tag.js
   var t = globalThis;
   var e = t.ShadowRoot && (void 0 === t.ShadyCSS || t.ShadyCSS.nativeShadow) && "adoptedStyleSheets" in Document.prototype && "replace" in CSSStyleSheet.prototype;
   var s = Symbol();
@@ -747,7 +747,7 @@
     return r(e5);
   })(t6) : t6;
 
-  // node_modules/@lit/reactive-element/reactive-element.js
+  // ../node_modules/@lit/reactive-element/reactive-element.js
   var { is: i2, defineProperty: e2, getOwnPropertyDescriptor: h, getOwnPropertyNames: r2, getOwnPropertySymbols: o2, getPrototypeOf: n2 } = Object;
   var a = globalThis;
   var c2 = a.trustedTypes;
@@ -969,7 +969,7 @@
   };
   y.elementStyles = [], y.shadowRootOptions = { mode: "open" }, y[d("elementProperties")] = /* @__PURE__ */ new Map(), y[d("finalized")] = /* @__PURE__ */ new Map(), p?.({ ReactiveElement: y }), (a.reactiveElementVersions ??= []).push("2.1.2");
 
-  // node_modules/lit-html/lit-html.js
+  // ../node_modules/lit-html/lit-html.js
   var t2 = globalThis;
   var i3 = (t6) => t6;
   var s2 = t2.trustedTypes;
@@ -1224,7 +1224,7 @@
     return h4._$AI(t6), h4;
   };
 
-  // node_modules/lit-element/lit-element.js
+  // ../node_modules/lit-element/lit-element.js
   var s3 = globalThis;
   var i4 = class extends y {
     constructor() {
@@ -1253,7 +1253,7 @@
   o4?.({ LitElement: i4 });
   (s3.litElementVersions ??= []).push("4.2.2");
 
-  // node_modules/@marijn/find-cluster-break/src/index.js
+  // ../node_modules/@marijn/find-cluster-break/src/index.js
   var rangeFrom = [];
   var rangeTo = [];
   (() => {
@@ -1327,7 +1327,7 @@
     return code < 65536 ? 1 : 2;
   }
 
-  // node_modules/@codemirror/state/dist/index.js
+  // ../node_modules/@codemirror/state/dist/index.js
   var Text = class _Text {
     /**
     Get the line description around the given position.
@@ -4739,7 +4739,7 @@
     return strict === true ? -1 : string2.length;
   }
 
-  // node_modules/style-mod/src/style-mod.js
+  // ../node_modules/style-mod/src/style-mod.js
   var C2 = "\u037C";
   var COUNT = typeof Symbol == "undefined" ? "__" + C2 : Symbol.for(C2);
   var SET = typeof Symbol == "undefined" ? "__styleSet" + Math.floor(Math.random() * 1e8) : Symbol("styleSet");
@@ -4875,7 +4875,7 @@
     }
   };
 
-  // node_modules/w3c-keyname/index.js
+  // ../node_modules/w3c-keyname/index.js
   var base = {
     8: "Backspace",
     9: "Tab",
@@ -4981,7 +4981,7 @@
     return name2;
   }
 
-  // node_modules/crelt/index.js
+  // ../node_modules/crelt/index.js
   function crelt() {
     var elt = arguments[0];
     if (typeof elt == "string") elt = document.createElement(elt);
@@ -5010,7 +5010,7 @@
     }
   }
 
-  // node_modules/@codemirror/view/dist/index.js
+  // ../node_modules/@codemirror/view/dist/index.js
   var nav = typeof navigator != "undefined" ? navigator : { userAgent: "", vendor: "", platform: "" };
   var doc = typeof document != "undefined" ? document : { documentElement: { style: {} } };
   var ie_edge = /* @__PURE__ */ /Edge\/(\d+)/.exec(nav.userAgent);
@@ -14796,7 +14796,7 @@
     return activeLineGutterHighlighter;
   }
 
-  // node_modules/@lezer/common/dist/index.js
+  // ../node_modules/@lezer/common/dist/index.js
   var DefaultBufferLength = 1024;
   var nextPropID = 0;
   var Range2 = class {
@@ -16467,7 +16467,7 @@
   };
   var stoppedInner = new NodeProp({ perNode: true });
 
-  // node_modules/@lezer/highlight/dist/index.js
+  // ../node_modules/@lezer/highlight/dist/index.js
   var nextTagID = 0;
   var Tag = class _Tag {
     /**
@@ -17191,7 +17191,7 @@
     { tag: tags.punctuation, class: "tok-punctuation" }
   ]);
 
-  // node_modules/@codemirror/language/dist/index.js
+  // ../node_modules/@codemirror/language/dist/index.js
   var _a;
   var languageDataProp = /* @__PURE__ */ new NodeProp();
   function defineLanguageFacet(baseData) {
@@ -18423,7 +18423,7 @@
     auto: /* @__PURE__ */ Decoration.mark({ class: "cm-iso", inclusive: true, attributes: { dir: "auto" }, bidiIsolate: null })
   };
 
-  // node_modules/@codemirror/commands/dist/index.js
+  // ../node_modules/@codemirror/commands/dist/index.js
   var toggleComment = (target) => {
     let { state: state2 } = target, line = state2.doc.lineAt(state2.selection.main.from), config2 = getConfig(target.state, line.from);
     return config2.line ? toggleLineComment(target) : config2.block ? toggleBlockCommentByLine(target) : false;
@@ -19518,7 +19518,7 @@
   ].concat(standardKeymap);
   var indentWithTab = { key: "Tab", run: indentMore, shift: indentLess };
 
-  // node_modules/@codemirror/autocomplete/dist/index.js
+  // ../node_modules/@codemirror/autocomplete/dist/index.js
   var CompletionContext = class {
     /**
     Create a new completion context. (Mostly useful for testing
@@ -21335,7 +21335,7 @@
   ];
   var completionKeymapExt = /* @__PURE__ */ Prec.highest(/* @__PURE__ */ keymap.computeN([completionConfig], (state2) => state2.facet(completionConfig).defaultKeymap ? [completionKeymap] : []));
 
-  // node_modules/@lezer/lr/dist/index.js
+  // ../node_modules/@lezer/lr/dist/index.js
   var Stack = class _Stack {
     /**
     @internal
@@ -23113,7 +23113,7 @@
     return spec.get;
   }
 
-  // node_modules/@lezer/javascript/dist/index.js
+  // ../node_modules/@lezer/javascript/dist/index.js
   var noSemi = 317;
   var noSemiType = 318;
   var incdec = 1;
@@ -23325,7 +23325,7 @@
     tokenPrec: 15205
   });
 
-  // node_modules/@codemirror/lang-javascript/dist/index.js
+  // ../node_modules/@codemirror/lang-javascript/dist/index.js
   var snippets = [
     /* @__PURE__ */ snippetCompletion("function ${name}(${params}) {\n	${}\n}", {
       label: "function",
@@ -23637,7 +23637,7 @@
     return true;
   });
 
-  // node_modules/@lezer/css/dist/index.js
+  // ../node_modules/@lezer/css/dist/index.js
   var descendantOp = 148;
   var Unit = 1;
   var identifier = 149;
@@ -23817,7 +23817,7 @@
     tokenPrec: 2433
   });
 
-  // node_modules/@codemirror/lang-css/dist/index.js
+  // ../node_modules/@codemirror/lang-css/dist/index.js
   var _properties = null;
   function properties() {
     if (!_properties && typeof document == "object" && document.body) {
@@ -24678,7 +24678,7 @@
     return new LanguageSupport(cssLanguage, cssLanguage.data.of({ autocomplete: cssCompletionSource }));
   }
 
-  // node_modules/@lezer/json/dist/index.js
+  // ../node_modules/@lezer/json/dist/index.js
   var jsonHighlighting = styleTags({
     String: tags.string,
     Number: tags.number,
@@ -24710,7 +24710,7 @@
     tokenPrec: 0
   });
 
-  // node_modules/@codemirror/lang-json/dist/index.js
+  // ../node_modules/@codemirror/lang-json/dist/index.js
   var jsonLanguage = /* @__PURE__ */ LRLanguage.define({
     name: "json",
     parser: /* @__PURE__ */ parser3.configure({
@@ -24733,7 +24733,7 @@
     return new LanguageSupport(jsonLanguage);
   }
 
-  // node_modules/@codemirror/lang-sql/dist/index.js
+  // ../node_modules/@codemirror/lang-sql/dist/index.js
   var whitespace = 36;
   var LineComment2 = 1;
   var BlockComment2 = 2;
@@ -25448,7 +25448,7 @@
     plsqlQuotingMechanism: true
   });
 
-  // node_modules/@codemirror/lint/dist/index.js
+  // ../node_modules/@codemirror/lint/dist/index.js
   var SelectedDiagnostic = class {
     constructor(from, to, diagnostic) {
       this.from = from;
@@ -26646,7 +26646,7 @@
   defineKnxCodeEditor();
   if (typeof window !== "undefined" && !window.__knxDefineCodeEditor) window.__knxDefineCodeEditor = defineKnxCodeEditor;
 
-  // node_modules/lit-html/directive.js
+  // ../node_modules/lit-html/directive.js
   var t4 = { ATTRIBUTE: 1, CHILD: 2, PROPERTY: 3, BOOLEAN_ATTRIBUTE: 4, EVENT: 5, ELEMENT: 6 };
   var e4 = (t6) => (...e5) => ({ _$litDirective$: t6, values: e5 });
   var i5 = class {
@@ -26666,7 +26666,7 @@
     }
   };
 
-  // node_modules/lit-html/directive-helpers.js
+  // ../node_modules/lit-html/directive-helpers.js
   var { I: t5 } = j;
   var i6 = (o5) => o5;
   var r4 = (o5) => void 0 === o5.strings;
@@ -26700,7 +26700,7 @@
     o5._$AR(), o5._$AA.remove();
   };
 
-  // node_modules/lit-html/directives/live.js
+  // ../node_modules/lit-html/directives/live.js
   var l3 = e4(class extends i5 {
     constructor(r5) {
       if (super(r5), r5.type !== t4.PROPERTY && r5.type !== t4.ATTRIBUTE && r5.type !== t4.BOOLEAN_ATTRIBUTE) throw Error("The `live` directive is not allowed on child or event bindings");
@@ -28443,7 +28443,7 @@ knx-menu { display: inline-block; position: relative; }
     }
   };
 
-  // node_modules/lit-html/directives/repeat.js
+  // ../node_modules/lit-html/directives/repeat.js
   var u4 = (e5, s5, t6) => {
     const r5 = /* @__PURE__ */ new Map();
     for (let l4 = s5; l4 <= t6; l4++) r5.set(e5[l4], l4);
@@ -30742,12 +30742,12 @@ knx-menu { display: inline-block; position: relative; }
     });
   }
 
-  // node_modules/@zag-js/vanilla/dist/chunk-QZ7TP4HQ.mjs
+  // ../node_modules/@zag-js/vanilla/dist/chunk-QZ7TP4HQ.mjs
   var __defProp2 = Object.defineProperty;
   var __defNormalProp = (obj, key, value) => key in obj ? __defProp2(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
   var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
 
-  // node_modules/@zag-js/utils/dist/chunk-MXGZDBDQ.mjs
+  // ../node_modules/@zag-js/utils/dist/chunk-MXGZDBDQ.mjs
   var __defProp3 = Object.defineProperty;
   var __typeError = (msg) => {
     throw TypeError(msg);
@@ -30758,7 +30758,7 @@ knx-menu { display: inline-block; position: relative; }
   var __privateGet = (obj, member, getter) => (__accessCheck(obj, member, "read from private field"), getter ? getter.call(obj) : member.get(obj));
   var __privateAdd = (obj, member, value) => member.has(obj) ? __typeError("Cannot add the same private member more than once") : member instanceof WeakSet ? member.add(obj) : member.set(obj, value);
 
-  // node_modules/@zag-js/utils/dist/array.mjs
+  // ../node_modules/@zag-js/utils/dist/array.mjs
   function toArray(v3) {
     if (v3 == null) return [];
     return Array.isArray(v3) ? v3 : [v3];
@@ -30784,7 +30784,7 @@ knx-menu { display: inline-block; position: relative; }
     return v3[prevIndex(v3, index, opts)];
   }
 
-  // node_modules/@zag-js/utils/dist/equal.mjs
+  // ../node_modules/@zag-js/utils/dist/equal.mjs
   var isArrayLike = (value) => value?.constructor.name === "Array";
   var isArrayEqual = (a3, b3) => {
     if (a3.length !== b3.length) return false;
@@ -30820,7 +30820,7 @@ knx-menu { display: inline-block; position: relative; }
     return true;
   };
 
-  // node_modules/@zag-js/utils/dist/guard.mjs
+  // ../node_modules/@zag-js/utils/dist/guard.mjs
   var isObjectLike = (v3) => v3 != null && typeof v3 === "object";
   var isString = (v3) => typeof v3 === "string";
   var isFunction = (v3) => typeof v3 === "function";
@@ -30839,7 +30839,7 @@ knx-menu { display: inline-block; position: relative; }
   var isVueElement = (x2) => typeof x2 === "object" && x2 !== null && "__v_isVNode" in x2;
   var isFrameworkElement = (x2) => isReactElement(x2) || isVueElement(x2);
 
-  // node_modules/@zag-js/utils/dist/functions.mjs
+  // ../node_modules/@zag-js/utils/dist/functions.mjs
   var runIfFn = (v3, ...a3) => {
     const res = typeof v3 === "function" ? v3(...a3) : v3;
     return res ?? void 0;
@@ -30851,7 +30851,7 @@ knx-menu { display: inline-block; position: relative; }
     });
   };
 
-  // node_modules/@zag-js/utils/dist/object.mjs
+  // ../node_modules/@zag-js/utils/dist/object.mjs
   function compact(obj) {
     if (!isPlainObject(obj) || obj === void 0) return obj;
     const keys2 = Reflect.ownKeys(obj).filter((key) => typeof key === "string");
@@ -30884,7 +30884,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   };
 
-  // node_modules/@zag-js/utils/dist/timers.mjs
+  // ../node_modules/@zag-js/utils/dist/timers.mjs
   var currentTime = () => performance.now();
   var _tick;
   var Timer = class {
@@ -30953,7 +30953,7 @@ knx-menu { display: inline-block; position: relative; }
     return () => timer.stop();
   }
 
-  // node_modules/@zag-js/utils/dist/warning.mjs
+  // ../node_modules/@zag-js/utils/dist/warning.mjs
   function warn(...a3) {
     const m3 = a3.length === 1 ? a3[0] : a3[1];
     const c5 = a3.length === 2 ? a3[0] : true;
@@ -30980,7 +30980,7 @@ knx-menu { display: inline-block; position: relative; }
       throw new Error(`[zag-js${scope ? ` > ${scope}` : ""}] missing required props: ${missingKeys.join(", ")}`);
   }
 
-  // node_modules/@zag-js/core/dist/replace-tracker.mjs
+  // ../node_modules/@zag-js/core/dist/replace-tracker.mjs
   function createReplaceTracker() {
     const newest = /* @__PURE__ */ new Map();
     return {
@@ -30995,7 +30995,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/core/dist/state.mjs
+  // ../node_modules/@zag-js/core/dist/state.mjs
   var STATE_DELIMITER = ".";
   var ABSOLUTE_PREFIX = "#";
   var stateIndexCache = /* @__PURE__ */ new WeakMap();
@@ -31163,13 +31163,13 @@ knx-menu { display: inline-block; position: relative; }
     return getStateChain(machine3, state2).some((item) => item.state.tags?.includes(tag));
   }
 
-  // node_modules/@zag-js/core/dist/create-machine.mjs
+  // ../node_modules/@zag-js/core/dist/create-machine.mjs
   function createMachine(config2) {
     ensureStateIndex(config2);
     return config2;
   }
 
-  // node_modules/@zag-js/core/dist/types.mjs
+  // ../node_modules/@zag-js/core/dist/types.mjs
   var MachineStatus = /* @__PURE__ */ ((MachineStatus2) => {
     MachineStatus2["NotStarted"] = "Not Started";
     MachineStatus2["Started"] = "Started";
@@ -31178,12 +31178,12 @@ knx-menu { display: inline-block; position: relative; }
   })(MachineStatus || {});
   var INIT_STATE = "__init__";
 
-  // node_modules/@zag-js/dom-query/dist/chunk-QZ7TP4HQ.mjs
+  // ../node_modules/@zag-js/dom-query/dist/chunk-QZ7TP4HQ.mjs
   var __defProp4 = Object.defineProperty;
   var __defNormalProp3 = (obj, key, value) => key in obj ? __defProp4(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
   var __publicField3 = (obj, key, value) => __defNormalProp3(obj, typeof key !== "symbol" ? key + "" : key, value);
 
-  // node_modules/@zag-js/dom-query/dist/shared.mjs
+  // ../node_modules/@zag-js/dom-query/dist/shared.mjs
   var noop = () => void 0;
   var isObject = (v3) => typeof v3 === "object" && v3 !== null;
   var dataAttr = (guard) => guard ? "" : void 0;
@@ -31192,7 +31192,7 @@ knx-menu { display: inline-block; position: relative; }
   var cssesc = (value) => globalThis.CSS?.escape?.(value) ?? value.replace(BACKSLASH_RE, "\\\\").replace(DOUBLE_QUOTE_RE, '\\"');
   var getByOwnerId = (id2) => `[data-ownedby~="${cssesc(String(id2))}"]`;
 
-  // node_modules/@zag-js/dom-query/dist/node.mjs
+  // ../node_modules/@zag-js/dom-query/dist/node.mjs
   var ELEMENT_NODE = 1;
   var DOCUMENT_NODE = 9;
   var DOCUMENT_FRAGMENT_NODE = 11;
@@ -31281,7 +31281,7 @@ knx-menu { display: inline-block; position: relative; }
     return node.ownerDocument ?? document;
   }
 
-  // node_modules/@zag-js/dom-query/dist/computed-style.mjs
+  // ../node_modules/@zag-js/dom-query/dist/computed-style.mjs
   var styleCache = /* @__PURE__ */ new WeakMap();
   function getComputedStyle2(el) {
     if (!styleCache.has(el)) {
@@ -31290,7 +31290,7 @@ knx-menu { display: inline-block; position: relative; }
     return styleCache.get(el);
   }
 
-  // node_modules/@zag-js/dom-query/dist/platform.mjs
+  // ../node_modules/@zag-js/dom-query/dist/platform.mjs
   var isDom = () => typeof document !== "undefined";
   function getPlatform() {
     const agent = navigator.userAgentData;
@@ -31306,7 +31306,7 @@ knx-menu { display: inline-block; position: relative; }
   var isIos = () => isIPhone() || isIPad();
   var isMac = () => pt(MAC_REGEX);
 
-  // node_modules/@zag-js/dom-query/dist/controller.mjs
+  // ../node_modules/@zag-js/dom-query/dist/controller.mjs
   var INTERACTIVE_CONTAINER_ROLE = /* @__PURE__ */ new Set(["menu", "listbox", "dialog", "grid", "tree", "region", "application"]);
   var isInteractiveContainerRole = (role) => INTERACTIVE_CONTAINER_ROLE.has(role);
   var getAriaControls = (element) => element.getAttribute("aria-controls")?.split(" ") || [];
@@ -31394,7 +31394,7 @@ knx-menu { display: inline-block; position: relative; }
     return Boolean(controller && isInteractiveContainerElement(element));
   }
 
-  // node_modules/@zag-js/dom-query/dist/event.mjs
+  // ../node_modules/@zag-js/dom-query/dist/event.mjs
   function getComposedPath(event) {
     return event.composedPath?.() ?? event.nativeEvent?.composedPath?.();
   }
@@ -31440,7 +31440,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   };
 
-  // node_modules/@zag-js/dom-query/dist/tabbable.mjs
+  // ../node_modules/@zag-js/dom-query/dist/tabbable.mjs
   var isFrame = (el) => isHTMLElement(el) && el.tagName === "IFRAME";
   var NATURALLY_TABBABLE_REGEX = /^(audio|video|details)$/;
   function parseTabIndex(el) {
@@ -31580,7 +31580,7 @@ knx-menu { display: inline-block; position: relative; }
     return node.tabIndex;
   }
 
-  // node_modules/@zag-js/dom-query/dist/initial-focus.mjs
+  // ../node_modules/@zag-js/dom-query/dist/initial-focus.mjs
   function getInitialFocus(options6) {
     const { root, getInitialEl, filter, enabled = true } = options6;
     if (!enabled) return false;
@@ -31594,7 +31594,7 @@ knx-menu { display: inline-block; position: relative; }
     return node || root || void 0;
   }
 
-  // node_modules/@zag-js/dom-query/dist/raf.mjs
+  // ../node_modules/@zag-js/dom-query/dist/raf.mjs
   var AnimationFrame = class _AnimationFrame {
     constructor() {
       __publicField3(this, "id", null);
@@ -31642,7 +31642,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dom-query/dist/mutation-observer.mjs
+  // ../node_modules/@zag-js/dom-query/dist/mutation-observer.mjs
   function observeChildrenImpl(node, options6) {
     const { callback: fn } = options6;
     if (!node) return;
@@ -31666,7 +31666,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dom-query/dist/overflow.mjs
+  // ../node_modules/@zag-js/dom-query/dist/overflow.mjs
   function getNearestOverflowAncestor(el) {
     const parentNode = getParentNode(el);
     if (isRootElement(parentNode)) return getDocument(parentNode).body;
@@ -31681,7 +31681,7 @@ knx-menu { display: inline-block; position: relative; }
     return OVERFLOW_RE.test(overflow + overflowY + overflowX) && !nonOverflowValues.has(display);
   }
 
-  // node_modules/@zag-js/dom-query/dist/text-selection.mjs
+  // ../node_modules/@zag-js/dom-query/dist/text-selection.mjs
   var state = "default";
   var userSelect = "";
   var elementMap = /* @__PURE__ */ new WeakMap();
@@ -31747,7 +31747,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dom-query/dist/pointer-move.mjs
+  // ../node_modules/@zag-js/dom-query/dist/pointer-move.mjs
   function trackPointerMove(doc2, handlers2) {
     const { onPointerMove, onPointerUp } = handlers2;
     const handleMove = (event) => {
@@ -31777,12 +31777,12 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dom-query/dist/query.mjs
+  // ../node_modules/@zag-js/dom-query/dist/query.mjs
   function queryAll(root, selector) {
     return Array.from(root?.querySelectorAll(selector) ?? []);
   }
 
-  // node_modules/@zag-js/dom-query/dist/resize-observer.mjs
+  // ../node_modules/@zag-js/dom-query/dist/resize-observer.mjs
   function createSharedResizeObserver(options6) {
     const listeners = /* @__PURE__ */ new WeakMap();
     let observer;
@@ -31831,7 +31831,7 @@ knx-menu { display: inline-block; position: relative; }
     box: "border-box"
   });
 
-  // node_modules/@zag-js/dom-query/dist/set.mjs
+  // ../node_modules/@zag-js/dom-query/dist/set.mjs
   function setStyle(el, style) {
     if (!el) return noop;
     const prev2 = Object.keys(style).reduce((acc, key) => {
@@ -31863,7 +31863,7 @@ knx-menu { display: inline-block; position: relative; }
     return Object.keys(a3).every((key) => a3[key] === b3[key]);
   }
 
-  // node_modules/@zag-js/dom-query/dist/wait-for.mjs
+  // ../node_modules/@zag-js/dom-query/dist/wait-for.mjs
   function waitForPromise(promise, controller, timeout) {
     const { signal } = controller;
     const wrappedPromise = new Promise((resolve, reject) => {
@@ -31918,7 +31918,7 @@ knx-menu { display: inline-block; position: relative; }
     );
   }
 
-  // node_modules/@zag-js/dom-query/dist/when-node.mjs
+  // ../node_modules/@zag-js/dom-query/dist/when-node.mjs
   function whenNode(nodeOrFn, fn, options6 = {}) {
     const { defer, onMissing } = options6;
     const getNode = () => typeof nodeOrFn === "function" ? nodeOrFn() : nodeOrFn;
@@ -31954,7 +31954,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/core/dist/scope.mjs
+  // ../node_modules/@zag-js/core/dist/scope.mjs
   function createScope(props2) {
     const getRootNode2 = () => props2.getRootNode?.() ?? document;
     const getDoc = () => getDocument(getRootNode2());
@@ -31972,7 +31972,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/types/dist/prop-types.mjs
+  // ../node_modules/@zag-js/types/dist/prop-types.mjs
   function createNormalizer(fn) {
     return new Proxy({}, {
       get(_target, key) {
@@ -31985,10 +31985,10 @@ knx-menu { display: inline-block; position: relative; }
     });
   }
 
-  // node_modules/@zag-js/types/dist/create-props.mjs
+  // ../node_modules/@zag-js/types/dist/create-props.mjs
   var createProps = () => (props2) => Array.from(new Set(props2));
 
-  // node_modules/@zag-js/vanilla/dist/normalize-props.mjs
+  // ../node_modules/@zag-js/vanilla/dist/normalize-props.mjs
   var propMap = {
     onFocus: "onFocusin",
     onBlur: "onFocusout",
@@ -32012,7 +32012,7 @@ knx-menu { display: inline-block; position: relative; }
     }, {});
   });
 
-  // node_modules/@zag-js/vanilla/dist/spread-props.mjs
+  // ../node_modules/@zag-js/vanilla/dist/spread-props.mjs
   var prevAttrsMap = /* @__PURE__ */ new WeakMap();
   var assignableProps = /* @__PURE__ */ new Set(["value", "checked", "selected"]);
   var caseSensitiveSvgAttrs2 = /* @__PURE__ */ new Set([
@@ -32142,7 +32142,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/store/dist/global.mjs
+  // ../node_modules/@zag-js/store/dist/global.mjs
   function glob() {
     if (typeof globalThis !== "undefined") return globalThis;
     if (typeof self !== "undefined") return self;
@@ -32157,7 +32157,7 @@ knx-menu { display: inline-block; position: relative; }
   }
   var refSet = globalRef("__zag__refSet", () => /* @__PURE__ */ new WeakSet());
 
-  // node_modules/@zag-js/store/dist/utils.mjs
+  // ../node_modules/@zag-js/store/dist/utils.mjs
   var isReactElement2 = (x2) => typeof x2 === "object" && x2 !== null && "$$typeof" in x2 && "props" in x2;
   var isVueElement2 = (x2) => typeof x2 === "object" && x2 !== null && "__v_isVNode" in x2;
   var isDOMElement = (x2) => typeof x2 === "object" && x2 !== null && "nodeType" in x2 && typeof x2.nodeName === "string";
@@ -32166,7 +32166,7 @@ knx-menu { display: inline-block; position: relative; }
   var canProxy = (x2) => isObject2(x2) && !refSet.has(x2) && (Array.isArray(x2) || !(Symbol.iterator in x2)) && !isElement2(x2) && !(x2 instanceof WeakMap) && !(x2 instanceof WeakSet) && !(x2 instanceof Error) && !(x2 instanceof Number) && !(x2 instanceof Date) && !(x2 instanceof String) && !(x2 instanceof RegExp) && !(x2 instanceof ArrayBuffer) && !(x2 instanceof Promise) && !(x2 instanceof File) && !(x2 instanceof Blob) && !(x2 instanceof AbortController);
   var isDev = () => true;
 
-  // node_modules/proxy-compare/dist/index.js
+  // ../node_modules/proxy-compare/dist/index.js
   var TRACK_MEMO_SYMBOL = Symbol();
   var GET_ORIGINAL_SYMBOL = Symbol();
   var getProto = Object.getPrototypeOf;
@@ -32182,7 +32182,7 @@ knx-menu { display: inline-block; position: relative; }
     objectsToTrack.set(obj, mark);
   };
 
-  // node_modules/@zag-js/store/dist/proxy.mjs
+  // ../node_modules/@zag-js/store/dist/proxy.mjs
   var proxyStateMap = globalRef("__zag__proxyStateMap", () => /* @__PURE__ */ new WeakMap());
   var buildProxyFunction = (objectIs = Object.is, newProxy = (target, handler) => new Proxy(target, handler), snapCache = /* @__PURE__ */ new WeakMap(), createSnapshot = (target, version) => {
     const cache2 = snapCache.get(target);
@@ -32390,7 +32390,7 @@ knx-menu { display: inline-block; position: relative; }
     return createSnapshot(target, ensureVersion());
   }
 
-  // node_modules/@zag-js/vanilla/dist/bindable.mjs
+  // ../node_modules/@zag-js/vanilla/dist/bindable.mjs
   function bindable(props2) {
     const initial = props2().value ?? props2().defaultValue;
     if (props2().debug) {
@@ -32436,7 +32436,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   };
 
-  // node_modules/@zag-js/vanilla/dist/refs.mjs
+  // ../node_modules/@zag-js/vanilla/dist/refs.mjs
   function createRefs(refs) {
     const ref2 = { current: refs };
     return {
@@ -32449,7 +32449,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/vanilla/dist/merge-machine-props.mjs
+  // ../node_modules/@zag-js/vanilla/dist/merge-machine-props.mjs
   function mergeMachineProps(prev2, next2) {
     if (!isPlainObject(prev2) || !isPlainObject(next2)) {
       return next2 === void 0 ? prev2 : next2;
@@ -32470,7 +32470,7 @@ knx-menu { display: inline-block; position: relative; }
     return result;
   }
 
-  // node_modules/@zag-js/vanilla/dist/machine.mjs
+  // ../node_modules/@zag-js/vanilla/dist/machine.mjs
   var VanillaMachine = class {
     constructor(machine3, userProps = {}) {
       __publicField(this, "machine", machine3);
@@ -32817,7 +32817,7 @@ knx-menu { display: inline-block; position: relative; }
     }
   };
 
-  // node_modules/@zag-js/dialog/dist/index.mjs
+  // ../node_modules/@zag-js/dialog/dist/index.mjs
   var dist_exports = {};
   __export(dist_exports, {
     anatomy: () => anatomy,
@@ -32827,7 +32827,7 @@ knx-menu { display: inline-block; position: relative; }
     splitProps: () => splitProps2
   });
 
-  // node_modules/@zag-js/anatomy/dist/create-anatomy.mjs
+  // ../node_modules/@zag-js/anatomy/dist/create-anatomy.mjs
   var createAnatomy = (name2, parts3 = []) => ({
     parts: (...values2) => {
       if (isEmpty(parts3)) {
@@ -32855,7 +32855,7 @@ knx-menu { display: inline-block; position: relative; }
   var toKebabCase = (value) => value.replace(/([A-Z])([A-Z])/g, "$1-$2").replace(/([a-z])([A-Z])/g, "$1-$2").replace(/[\s_]+/g, "-").toLowerCase();
   var isEmpty = (v3) => v3.length === 0;
 
-  // node_modules/@zag-js/dialog/dist/dialog.anatomy.mjs
+  // ../node_modules/@zag-js/dialog/dist/dialog.anatomy.mjs
   var anatomy = createAnatomy("dialog").parts(
     "trigger",
     "backdrop",
@@ -32867,7 +32867,7 @@ knx-menu { display: inline-block; position: relative; }
   );
   var parts = anatomy.build();
 
-  // node_modules/@zag-js/dialog/dist/dialog.dom.mjs
+  // ../node_modules/@zag-js/dialog/dist/dialog.dom.mjs
   var getPositionerId = (ctx) => ctx.ids?.positioner ?? `dialog:${ctx.id}:positioner`;
   var getBackdropId = (ctx) => ctx.ids?.backdrop ?? `dialog:${ctx.id}:backdrop`;
   var getContentId = (ctx) => ctx.ids?.content ?? `dialog:${ctx.id}:content`;
@@ -32894,7 +32894,7 @@ knx-menu { display: inline-block; position: relative; }
     return ctx.getById(getTriggerId(ctx, value));
   };
 
-  // node_modules/@zag-js/dialog/dist/dialog.connect.mjs
+  // ../node_modules/@zag-js/dialog/dist/dialog.connect.mjs
   function connect(service, normalize) {
     const { state: state2, send, context, prop, scope } = service;
     const ariaLabel = prop("aria-label");
@@ -33000,7 +33000,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/aria-hidden/dist/walk-tree-outside.mjs
+  // ../node_modules/@zag-js/aria-hidden/dist/walk-tree-outside.mjs
   var counterMap = /* @__PURE__ */ new WeakMap();
   var uncontrolledNodes = /* @__PURE__ */ new WeakMap();
   var markerMap = {};
@@ -33171,7 +33171,7 @@ knx-menu { display: inline-block; position: relative; }
     return () => lockStack.remove(lock);
   };
 
-  // node_modules/@zag-js/aria-hidden/dist/aria-hidden.mjs
+  // ../node_modules/@zag-js/aria-hidden/dist/aria-hidden.mjs
   var getParentNode2 = (originalTarget) => {
     const target = Array.isArray(originalTarget) ? originalTarget[0] : originalTarget;
     return target.ownerDocument.body;
@@ -33186,7 +33186,7 @@ knx-menu { display: inline-block; position: relative; }
     });
   };
 
-  // node_modules/@zag-js/aria-hidden/dist/index.mjs
+  // ../node_modules/@zag-js/aria-hidden/dist/index.mjs
   var raf2 = (fn) => {
     const frameId = requestAnimationFrame(() => fn());
     return () => cancelAnimationFrame(frameId);
@@ -33208,7 +33208,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/interact-outside/dist/frame-utils.mjs
+  // ../node_modules/@zag-js/interact-outside/dist/frame-utils.mjs
   function getWindowFrames(win) {
     const frames = {
       each(cb) {
@@ -33266,7 +33266,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/interact-outside/dist/index.mjs
+  // ../node_modules/@zag-js/interact-outside/dist/index.mjs
   var POINTER_OUTSIDE_EVENT = "pointerdown.outside";
   var FOCUS_OUTSIDE_EVENT = "focus.outside";
   function isComposedPathFocusable(composedPath) {
@@ -33435,7 +33435,7 @@ knx-menu { display: inline-block; position: relative; }
     return el.dispatchEvent(event);
   }
 
-  // node_modules/@zag-js/dismissable/dist/escape-keydown.mjs
+  // ../node_modules/@zag-js/dismissable/dist/escape-keydown.mjs
   function trackEscapeKeydown(node, fn) {
     const handleKeyDown = (event) => {
       if (event.key !== "Escape") return;
@@ -33445,7 +33445,7 @@ knx-menu { display: inline-block; position: relative; }
     return addDomEvent(getDocument(node), "keydown", handleKeyDown, { capture: true });
   }
 
-  // node_modules/@zag-js/dismissable/dist/layer-stack.mjs
+  // ../node_modules/@zag-js/dismissable/dist/layer-stack.mjs
   var LAYER_REQUEST_DISMISS_EVENT = "layer:request-dismiss";
   var layerStack = {
     layers: [],
@@ -33600,7 +33600,7 @@ knx-menu { display: inline-block; position: relative; }
     el.addEventListener(type, callback, { once: true });
   }
 
-  // node_modules/@zag-js/dismissable/dist/pointer-event-outside.mjs
+  // ../node_modules/@zag-js/dismissable/dist/pointer-event-outside.mjs
   var originalBodyPointerEvents = /* @__PURE__ */ new WeakMap();
   var layerObservers = /* @__PURE__ */ new WeakMap();
   function getDesiredPointerEvents(node) {
@@ -33677,7 +33677,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dismissable/dist/dismissable-layer.mjs
+  // ../node_modules/@zag-js/dismissable/dist/dismissable-layer.mjs
   function trackDismissableElementImpl(node, options6) {
     const {
       onDismiss,
@@ -33755,12 +33755,12 @@ knx-menu { display: inline-block; position: relative; }
     });
   }
 
-  // node_modules/@zag-js/focus-trap/dist/chunk-QZ7TP4HQ.mjs
+  // ../node_modules/@zag-js/focus-trap/dist/chunk-QZ7TP4HQ.mjs
   var __defProp5 = Object.defineProperty;
   var __defNormalProp4 = (obj, key, value) => key in obj ? __defProp5(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
   var __publicField4 = (obj, key, value) => __defNormalProp4(obj, typeof key !== "symbol" ? key + "" : key, value);
 
-  // node_modules/@zag-js/focus-trap/dist/focus-trap.mjs
+  // ../node_modules/@zag-js/focus-trap/dist/focus-trap.mjs
   var activeFocusTraps = {
     activateTrap(trapStack, trap) {
       if (trapStack.length > 0) {
@@ -34372,7 +34372,7 @@ knx-menu { display: inline-block; position: relative; }
   var delay = (fn) => setTimeout(fn, 0);
   var isSelectableInput = (node) => node.localName === "input" && "select" in node && typeof node.select === "function";
 
-  // node_modules/@zag-js/focus-trap/dist/index.mjs
+  // ../node_modules/@zag-js/focus-trap/dist/index.mjs
   function trapFocus(el, options6 = {}) {
     let trap;
     const cleanup = raf(() => {
@@ -34401,7 +34401,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/remove-scroll/dist/index.mjs
+  // ../node_modules/@zag-js/remove-scroll/dist/index.mjs
   var LOCK_CLASSNAME = "data-scroll-lock";
   var lockMap = /* @__PURE__ */ new WeakMap();
   function getPaddingProperty(documentElement) {
@@ -34483,7 +34483,7 @@ knx-menu { display: inline-block; position: relative; }
     };
   }
 
-  // node_modules/@zag-js/dialog/dist/dialog.machine.mjs
+  // ../node_modules/@zag-js/dialog/dist/dialog.machine.mjs
   var machine = createMachine({
     props({ props: props2, scope }) {
       const alertDialog = props2.role === "alertdialog";
@@ -34700,7 +34700,7 @@ knx-menu { display: inline-block; position: relative; }
     }
   });
 
-  // node_modules/@zag-js/dialog/dist/dialog.props.mjs
+  // ../node_modules/@zag-js/dialog/dist/dialog.props.mjs
   var props = createProps()([
     "triggerValue",
     "aria-label",
@@ -34745,6 +34745,10 @@ knx-dialog .knx-positioner { position: fixed; inset: 0; display: flex; align-ite
 .knx-ask-text { color: var(--knx-text); line-height: 1.5; }
 .knx-dialog header { padding: 14px 20px; border-bottom: 1px solid var(--knx-border-subtle); display: flex; align-items: center; }
 .knx-dialog header h3 { margin: 0; flex: 1; font-size: 16px; color: var(--knx-text-strong); }
+.knx-dialog header .knx-dialog-tile { flex: 0 0 auto; width: 32px; height: 32px; margin-right: 12px; border-radius: 3px; display: grid; place-items: center; font-size: 15px; color: var(--knx-dialog-tone, var(--knx-accent)); background: color-mix(in srgb, var(--knx-dialog-tone, var(--knx-accent)) 14%, transparent); }
+.knx-dialog header .knx-dialog-head { flex: 1; min-width: 0; padding: 0; border: 0; font-weight: 400; }
+.knx-dialog header .knx-dialog-head h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.knx-dialog header .knx-dialog-head span { font-size: 12px; color: var(--knx-text-muted); }
 .knx-dialog-body { padding: 16px 20px; overflow: auto; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
 .knx-dialog-body p { margin: 0; }
 .knx-dialog footer { padding: 12px 20px; border-top: 1px solid var(--knx-border-subtle); display: flex; justify-content: flex-end; gap: 8px; }
@@ -34763,6 +34767,9 @@ knx-dialog .knx-positioner { position: fixed; inset: 0; display: flex; align-ite
     static properties = {
       open: { type: Boolean },
       heading: { type: String },
+      icon: { type: String },
+      subtitle: { type: String },
+      status: { attribute: false },
       size: { type: String },
       body: { attribute: false },
       actions: { attribute: false }
@@ -34795,7 +34802,9 @@ knx-dialog .knx-positioner { position: fixed; inset: 0; display: flex; align-ite
             <div ${spread(api.getPositionerProps())} class="knx-positioner">
                 <div ${spread(api.getContentProps())} class="knx-dialog knx-dialog-${this.size}">
                     <header>
-                        <h3 ${spread(api.getTitleProps())}>${this.heading}</h3>
+                        ${this.icon ? b2`<span class="knx-dialog-tile"><i class=${"fa " + this.icon}></i></span>` : A}
+                        ${this.subtitle ? b2`<div class="knx-dialog-head"><h3 ${spread(api.getTitleProps())}>${this.heading}</h3><span>${this.subtitle}</span></div>` : b2`<h3 ${spread(api.getTitleProps())}>${this.heading}</h3>`}
+                        ${this.status || A}
                         <button type="button" class=${options.closeButtonClass} title="Close" ${spread(api.getCloseTriggerProps())}><i class="fa fa-times"></i></button>
                     </header>
                     <div class="knx-dialog-body">${this.body}</div>
@@ -35258,11 +35267,11 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
         <button type="button" class="knx-button knx-primary" ?disabled=${!o5.dirty || !!o5.bad || !!o5.busy} @click=${o5.onSave}>${o5.busy ? o5.savingLabel || "Saving\u2026" : o5.saveLabel || "Save"}</button>`;
   }
 
-  // node_modules/@zag-js/splitter/dist/splitter.anatomy.mjs
+  // ../node_modules/@zag-js/splitter/dist/splitter.anatomy.mjs
   var anatomy2 = createAnatomy("splitter").parts("root", "panel", "resizeTrigger", "resizeTriggerIndicator");
   var parts2 = anatomy2.build();
 
-  // node_modules/@zag-js/splitter/dist/splitter.dom.mjs
+  // ../node_modules/@zag-js/splitter/dist/splitter.dom.mjs
   var getRootId = (ctx) => ctx.ids?.root ?? `splitter:${ctx.id}`;
   var getResizeTriggerId = (ctx, id2) => ctx.ids?.resizeTrigger?.(id2) ?? `splitter:${ctx.id}:splitter:${id2}`;
   var getPanelId = (ctx, id2) => ctx.ids?.panel?.(id2) ?? `splitter:${ctx.id}:panel:${id2}`;
@@ -35326,7 +35335,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     styleEl?.remove();
   };
 
-  // node_modules/@zag-js/splitter/dist/utils/aria.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/aria.mjs
   function calculateAriaValues({
     size,
     panels,
@@ -35384,7 +35393,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     };
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/fuzzy.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/fuzzy.mjs
   var PRECISION = 10;
   function fuzzyCompareNumbers(actual, expected, fractionDigits = PRECISION) {
     if (actual.toFixed(fractionDigits) === expected.toFixed(fractionDigits)) {
@@ -35411,7 +35420,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return true;
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/size.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/size.mjs
   var sizeRegex = /^(-?\d*\.?\d+)(%|px|em|rem|vw|vh)?$/;
   var percentRegex = /^(-?\d*\.?\d+)%$/;
   function getRootSize(rootEl, orientation) {
@@ -35514,7 +35523,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     }));
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/panel.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/panel.mjs
   function getPanelById(panels, id2) {
     const panel = panels.find((panel2) => panel2.id === id2);
     ensure(panel, () => `Panel data not found for id "${id2}"`);
@@ -35623,7 +35632,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return `clamp(${minSize ?? "0%"}, ${basis}, ${maxSize ?? "100%"})`;
   }
 
-  // node_modules/@zag-js/splitter/dist/splitter.connect.mjs
+  // ../node_modules/@zag-js/splitter/dist/splitter.connect.mjs
   function connect2(service, normalize) {
     const { state: state2, send, prop, computed, context, scope } = service;
     const horizontal = computed("horizontal");
@@ -35917,7 +35926,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     };
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/preserve-fixed-panel-sizes.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/preserve-fixed-panel-sizes.mjs
   function preserveFixedPanelSizes({
     panels,
     prevLayout,
@@ -35980,7 +35989,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return nextLayout.map((size) => size * scale);
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/resize-panel.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/resize-panel.mjs
   function resizePanel({ panels, index, size }) {
     const panel = panels[index];
     ensure(panel, () => `Panel data not found for index ${index}`);
@@ -36002,7 +36011,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return size;
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/resize-by-delta.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/resize-by-delta.mjs
   function resizeByDelta(props2) {
     let { delta, initialSize, panels, pivotIndices, prevSize, trigger } = props2;
     if (fuzzyNumbersEqual(delta, 0)) {
@@ -36137,7 +36146,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return nextSize;
   }
 
-  // node_modules/@zag-js/splitter/dist/utils/validate-sizes.mjs
+  // ../node_modules/@zag-js/splitter/dist/utils/validate-sizes.mjs
   function validateSizes({ size: prevSize, panels }) {
     const nextSize = [...prevSize];
     const nextSizeTotalSize = nextSize.reduce((accumulated, current) => accumulated + current, 0);
@@ -36179,7 +36188,7 @@ button.knx-chip { cursor: pointer; border: 0; font: inherit; }
     return nextSize;
   }
 
-  // node_modules/@zag-js/splitter/dist/splitter.machine.mjs
+  // ../node_modules/@zag-js/splitter/dist/splitter.machine.mjs
   var machine2 = createMachine({
     props({ props: props2 }) {
       ensureProps(props2, ["panels"]);
