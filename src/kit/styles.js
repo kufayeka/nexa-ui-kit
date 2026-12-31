@@ -317,6 +317,11 @@ knx-tab[hidden] { display: none !important; }
 .knx-kit .knx-dialog { min-width: 320px; max-width: min(640px, 92vw); max-height: 86vh; display: flex; flex-direction: column; background: var(--knx-bg, #fff);
   border: 1px solid var(--knx-border); border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
 .knx-kit .knx-dialog-title { padding: 10px 14px; font-weight: 700; font-size: 13px; color: var(--knx-text-strong); border-bottom: 1px solid var(--knx-border-subtle); }
+.knx-kit .knx-dialog-head { display: flex; align-items: center; gap: 12px; }
+.knx-kit .knx-dialog-tile { flex: none; width: 32px; height: 32px; border-radius: 3px; display: grid; place-items: center; font-size: 15px; color: var(--knx-dialog-tone, var(--knx-accent)); background: color-mix(in srgb, currentColor 14%, transparent); }
+.knx-kit .knx-dialog-names > span, .knx-kit .knx-dialog-names > small { display: block; }
+.knx-kit .knx-dialog-names > span { font-size: 14px; }
+.knx-kit .knx-dialog-names > small { font-size: 12px; font-weight: 400; color: var(--knx-text-muted); }
 .knx-kit .knx-dialog-body { padding: 12px 14px; overflow: auto; }
 .knx-kit .knx-dialog-foot { display: flex; justify-content: flex-end; gap: 6px; padding: 8px 14px; border-top: 1px solid var(--knx-border-subtle); }
 .knx-kit.knx-kit .knx-btn.knx-primary { background: var(--knx-accent); border-color: var(--knx-accent); color: #fff; }

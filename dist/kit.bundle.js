@@ -27198,6 +27198,11 @@ knx-tab[hidden] { display: none !important; }
 .knx-kit .knx-dialog { min-width: 320px; max-width: min(640px, 92vw); max-height: 86vh; display: flex; flex-direction: column; background: var(--knx-bg, #fff);
   border: 1px solid var(--knx-border); border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
 .knx-kit .knx-dialog-title { padding: 10px 14px; font-weight: 700; font-size: 13px; color: var(--knx-text-strong); border-bottom: 1px solid var(--knx-border-subtle); }
+.knx-kit .knx-dialog-head { display: flex; align-items: center; gap: 12px; }
+.knx-kit .knx-dialog-tile { flex: none; width: 32px; height: 32px; border-radius: 3px; display: grid; place-items: center; font-size: 15px; color: var(--knx-dialog-tone, var(--knx-accent)); background: color-mix(in srgb, currentColor 14%, transparent); }
+.knx-kit .knx-dialog-names > span, .knx-kit .knx-dialog-names > small { display: block; }
+.knx-kit .knx-dialog-names > span { font-size: 14px; }
+.knx-kit .knx-dialog-names > small { font-size: 12px; font-weight: 400; color: var(--knx-text-muted); }
 .knx-kit .knx-dialog-body { padding: 12px 14px; overflow: auto; }
 .knx-kit .knx-dialog-foot { display: flex; justify-content: flex-end; gap: 6px; padding: 8px 14px; border-top: 1px solid var(--knx-border-subtle); }
 .knx-kit.knx-kit .knx-btn.knx-primary { background: var(--knx-accent); border-color: var(--knx-accent); color: #fff; }
@@ -30888,7 +30893,9 @@ knx-menu { display: inline-block; position: relative; }
       };
       D(b2`<div class="knx-dialog" role="dialog" aria-modal="true" aria-label="${d3.title || ""}"
             style="${(d3.width ? "width:min(" + d3.width + "px,96vw);max-width:96vw;" : "") + (d3.height ? "height:min(" + d3.height + "px,94vh);max-height:94vh;" : "")}">
-            ${d3.title ? b2`<div class="knx-dialog-title">${d3.title}</div>` : A}
+            ${d3.icon ? b2`<div class="knx-dialog-title knx-dialog-head" style="${d3.tone ? "--knx-dialog-tone:" + d3.tone : ""}">
+                <span class="knx-dialog-tile"><i class="${d3.icon}"></i></span>
+                <span class="knx-dialog-names"><span>${d3.title}</span>${d3.subtitle ? b2`<small>${d3.subtitle}</small>` : A}</span></div>` : d3.title ? b2`<div class="knx-dialog-title">${d3.title}</div>` : A}
             <div class="knx-dialog-body">${body === void 0 || body === null ? A : body}</div>
             <div class="knx-dialog-foot">${buttons2.map(function(b3) {
         return b2`<button type="button" class="knx-btn ${b3.primary ? "knx-primary" : ""} ${b3.danger ? "knx-danger" : ""} ${b3.left ? "knx-left" : ""}" @click="${function() {

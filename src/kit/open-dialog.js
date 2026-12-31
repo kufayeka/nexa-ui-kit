@@ -3,6 +3,8 @@
 //
 //   content   a Lit template (or a string) for the body
 //   render    instead of content: a function (close) => template, for a body that needs the way to close the dialog itself
+//   icon      a Font Awesome class: the dialog then has a head with this picture, the title and `subtitle`, a line that says what it is for
+//   tone      the colour of that picture (else the accent)
 //   width     the width of the box in pixels (it never gets wider than the screen)
 //   height    a fixed height of the box in pixels (never taller than the screen). Left out, the box is as tall as its content.
 //             A body that must fill the box (two big panes side by side) needs it: a height that only follows the content
@@ -64,7 +66,10 @@ export function openDialog(d) {
         };
         render(html`<div class="knx-dialog" role="dialog" aria-modal="true" aria-label="${d.title || ""}"
             style="${(d.width ? "width:min(" + d.width + "px,96vw);max-width:96vw;" : "") + (d.height ? "height:min(" + d.height + "px,94vh);max-height:94vh;" : "")}">
-            ${d.title ? html`<div class="knx-dialog-title">${d.title}</div>` : nothing}
+            ${d.icon ? html`<div class="knx-dialog-title knx-dialog-head" style="${d.tone ? "--knx-dialog-tone:" + d.tone : ""}">
+                <span class="knx-dialog-tile"><i class="${d.icon}"></i></span>
+                <span class="knx-dialog-names"><span>${d.title}</span>${d.subtitle ? html`<small>${d.subtitle}</small>` : nothing}</span></div>`
+            : d.title ? html`<div class="knx-dialog-title">${d.title}</div>` : nothing}
             <div class="knx-dialog-body">${body === undefined || body === null ? nothing : body}</div>
             <div class="knx-dialog-foot">${buttons.map(function (b) {
                 return html`<button type="button" class="knx-btn ${b.primary ? "knx-primary" : ""} ${b.danger ? "knx-danger" : ""} ${b.left ? "knx-left" : ""}" @click="${function () { press(b); }}">${b.label}</button>`;
